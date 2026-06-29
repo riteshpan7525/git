@@ -19,4 +19,4 @@ code hota hai
 
 hoe to make git Available on your project
 
-step 1. intialize youe repository
+step 1. intialize y1
